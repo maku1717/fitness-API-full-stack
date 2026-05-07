@@ -1,7 +1,7 @@
 <template>
   <section class="banner">
     <div class="banner-content">
-      <h1 class="title">Push Your Limits..</h1>
+      <h1 class="title">..Push Your Limits..</h1>
       <p class="subtitle">
         Track your workouts, stay motivated, and achieve your fitness goals.
       </p>
